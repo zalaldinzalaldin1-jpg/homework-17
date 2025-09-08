@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="signupForm">
+            <h2>REGISTRATION FORM</h2>
+
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your name">
+                <div class="error-message" id="usernameError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email">
+                <div class="error-message" id="emailError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password">
+                <div class="error-message" id="passwordError"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="retypepassword">Retype Password</label>
+                <input type="password" id="retypepassword" name="retypepassword" placeholder="Enter password again">
+                <div class="error-message" id="retypepasswordError"></div>
+            </div>
+
+            <div class="form-group">
+                <button type="submit" class="submit">SUBMIT</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="main-1.js"></script>
+</body>
+</html>

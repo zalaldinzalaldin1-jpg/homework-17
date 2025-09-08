@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style-3.css">
+</head>
+<body>
+    <h1>Result: <span id="result">0</span></h1>
+    
+    <label for="number1">Number 1:</label><br>
+    <input type="number" name="number1" id="number1" placeholder="Enter Firrst Number" required><br><br>
+    
+    <label for="number2">Number 2:</label><br>
+    <input type="number" name="number2" id="number2" placeholder="Enter Second Number" required>
+    
+    <h4>Operator</h4>
+    <label for="chooseOperator"></label>
+    <select name="chooseOperator" id="chooseOperator">
+        <option value selected disabled>Choose Operator</option>
+        <option value="add">Add(+)</option>
+        <option value="minus">Minus(-)</option>
+        <option value="multipy" i>Multipy(*)</option>
+        <option value="divide">divide(/)</option>
+    </select><br><br>
+    
+    <button id="calculator">Calculator</button><br><br>
+    <button id="reset">Reset</button>
+    
+    <script src="main-3.js"></script>
+</body>
+</html>
